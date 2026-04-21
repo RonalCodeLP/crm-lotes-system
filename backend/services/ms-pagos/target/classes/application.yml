@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: ms-pagos
+  profiles:
+    active: dev
+
+  config:
+    import: "optional:configserver:${CONFIG_SERVER_URL:http://localhost:7071}"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL:http://localhost:7081/eureka}
+
+clients:
+  ms-ventas:
+    url: ${MS_VENTAS_URL:http://localhost:8085}
+
+logging:
+  level:
+    root: INFO
