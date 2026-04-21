@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS pagos (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    venta_id BIGINT NOT NULL,
+    monto DECIMAL(15,2) NOT NULL,
+    fecha DATE NOT NULL,
+    metodo_pago VARCHAR(50) NOT NULL
+);

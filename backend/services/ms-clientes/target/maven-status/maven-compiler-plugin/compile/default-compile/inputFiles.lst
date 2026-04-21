@@ -1,0 +1,15 @@
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\config\OpenApiConfig.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\controller\ClienteController.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\controller\GatewayInstanciasController.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\dto\ClienteRequest.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\dto\ClienteResponse.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\entity\Cliente.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\exception\ApiErrorResponse.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\exception\GlobalExceptionHandler.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\exception\ResourceNotFoundException.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\filter\CorrelationIdFilter.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\mapper\ClienteMapper.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\MsClientesApplication.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\repository\ClienteRepository.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\service\ClienteService.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-clientes\src\main\java\com\upeu\clientes\service\impl\ClienteServiceImpl.java

@@ -1,0 +1,16 @@
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\config\OpenApiConfig.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\controller\GatewayInstanciasController.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\controller\LoteController.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\dto\LoteRequest.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\dto\LoteResponse.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\entity\EstadoLote.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\entity\Lote.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\exception\ApiErrorResponse.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\exception\GlobalExceptionHandler.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\exception\ResourceNotFoundException.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\filter\CorrelationIdFilter.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\mapper\LoteMapper.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\MsLotesApplication.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\repository\LoteRepository.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\service\impl\LoteServiceImpl.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-lotes\src\main\java\com\upeu\lotes\service\LoteService.java

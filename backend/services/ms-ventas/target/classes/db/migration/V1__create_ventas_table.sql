@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS ventas (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    cliente_id BIGINT NOT NULL,
+    lote_id BIGINT NOT NULL,
+    estado VARCHAR(20) NOT NULL,
+    monto DECIMAL(15,2) NOT NULL
+);

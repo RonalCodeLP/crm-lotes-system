@@ -1,0 +1,17 @@
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\client\VentasClient.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\config\OpenApiConfig.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\controller\GatewayInstanciasController.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\controller\PagoController.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\dto\PagoRequest.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\dto\PagoResponse.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\dto\VentaDto.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\entity\Pago.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\exception\ApiErrorResponse.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\exception\GlobalExceptionHandler.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\exception\ResourceNotFoundException.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\filter\CorrelationIdFilter.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\mapper\PagoMapper.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\MsPagosApplication.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\repository\PagoRepository.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\service\impl\PagoServiceImpl.java
+C:\Proyecto-MS2026\PROYECTO UNIDAD 1\backend\services\ms-pagos\src\main\java\com\upeu\pagos\service\PagoService.java
