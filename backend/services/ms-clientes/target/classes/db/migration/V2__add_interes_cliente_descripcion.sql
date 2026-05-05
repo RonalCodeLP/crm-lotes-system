@@ -1,0 +1,3 @@
+ALTER TABLE clientes
+    ADD COLUMN interesado BOOLEAN NOT NULL DEFAULT FALSE,
+    ADD COLUMN descripcion VARCHAR(255) NULL;
